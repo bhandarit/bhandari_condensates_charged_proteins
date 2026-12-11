@@ -9,11 +9,13 @@ Workflow
 Set up the necessary computational environment for running simulations using the HOOMD-Blue engine.
 
 Install all required dependencies and ensure that HOOMD-Blue is properly configured before proceeding with the simulations.
+
 2. Single-Chain Simulation
 
 Run a single-chain simulation using the desired amino acid sequence.
 
-The purpose of this step is to generate an equilibrated single-chain conformation that can be used as the initial configuration for subsequent condensate simulations.
+The purpose of this step is to generate an single-chain conformation that can be used as the initial configuration for subsequent condensate simulations.
+
 3. Extraction of Single-Chain Coordinates
 
 Extract a reliable chain conformation from the single-chain simulation.
@@ -21,6 +23,7 @@ Extract a reliable chain conformation from the single-chain simulation.
     Use the coordinates.py scripts located inside the Slab_condensates_simulation folder.
     Extract a representative conformation from the simulation.
     Ensure that the extracted coordinates are properly positioned inside the simulation box.
+    Samples coordinates data files are in MPI_keeper link
 
 These coordinates will serve as the initial configuration for the condensate simulations.
 4. Sequence Modification and Metadata Generation
